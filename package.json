@@ -45,7 +45,7 @@
     "express-session": "^1.15.6",
     "helmet": "^8.3.0",
     "mariadb": "^3.5.5",
-    "marked": "^18.2.0",
+    "marked": "^18.2.1",
     "moment": "^2.31.0",
     "moment-duration-format": "^2.2.2",
     "node-fetch": "^3.3.2",
